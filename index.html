@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b1e22">
+<meta name="robots" content="noindex, nofollow">
+<title>Xác thực hàng chính hãng</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 132'%3E%3Cpolygon points='66,4 120,66 66,128 12,66' fill='%23ff6a13'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #1b1e22;
+  --panel: #24282d;
+  --deep: #1f2327;
+  --line: #3a4046;
+  --text: #eef0f2;
+  --muted: #a8b0b7;
+  --accent: #ff6a13;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  font-family: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--bg);
+}
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 44px 30px 0;
+  background: var(--panel);
+  text-align: center;
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 34px 100%, 0 calc(100% - 34px));
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 5px;
+  background: var(--accent);
+}
+.seal { display: block; width: 132px; height: 132px; margin: 0 auto 26px; overflow: visible; }
+.seal .shape { fill: var(--accent); transform-origin: 66px 66px; animation: pop .5s cubic-bezier(.2,.8,.2,1) both; }
+.seal .bevel { fill: none; stroke: #1b1e22; stroke-opacity: .3; stroke-width: 2; }
+.seal .tick {
+  fill: none; stroke: #1b1e22; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 100; stroke-dashoffset: 100;
+  animation: draw .5s .35s ease-out forwards;
+}
+.seal .shine { fill: #fff; opacity: 0; animation: sweep .9s .85s ease-in-out forwards; }
+@keyframes pop { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: scale(1); } }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes sweep {
+  0% { opacity: 0; transform: translateX(-70px) skewX(-20deg); }
+  30% { opacity: .35; }
+  100% { opacity: 0; transform: translateX(150px) skewX(-20deg); }
+}
+h1 {
+  margin: 0 0 12px;
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 1.1;
+  letter-spacing: .01em;
+}
+.lead { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.5; }
+.assure {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin: 24px 0 0; padding: 10px 16px;
+  border: 1px solid var(--line);
+  font-size: 16px; line-height: 1.4; color: var(--text);
+}
+.assure::before {
+  content: "";
+  flex: none; width: 11px; height: 13px;
+  background: var(--accent);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.notice {
+  margin: 32px -30px 0;
+  padding: 22px 30px 28px;
+  background:
+    repeating-linear-gradient(-45deg, rgba(255,106,19,.9) 0 10px, transparent 10px 20px) 0 0 / 100% 6px no-repeat,
+    var(--deep);
+  text-align: left;
+}
+.notice h2 { margin: 6px 0 6px; font-size: 18px; font-weight: 500; color: var(--accent); }
+.notice p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.55; }
+@media (prefers-reduced-motion: reduce) {
+  .seal .shape { animation: none; }
+  .seal .tick { animation: none; stroke-dashoffset: 0; }
+  .seal .shine { display: none; }
+}
+</style>
+</head>
+<body>
+<main class="card">
+  <svg class="seal" viewBox="0 0 132 132" role="img" aria-label="Đã xác thực hàng chính hãng">
+    <defs><clipPath id="cut"><polygon points="66,4 120,66 66,128 12,66"/></clipPath></defs>
+    <polygon class="shape" points="66,4 120,66 66,128 12,66"/>
+    <polygon class="bevel" points="66,20 106,66 66,112 26,66"/>
+    <path class="tick" d="M43 68 l16 16 l30 -34"/>
+    <g clip-path="url(#cut)"><rect class="shine" x="30" y="0" width="22" height="132"/></g>
+  </svg>
+
+  <h1>Sản phẩm chính hãng</h1>
+  <p class="lead">Đây là hàng chính hãng. Cảm ơn bạn đã ủng hộ!</p>
+  <p class="assure">Thương hiệu đã được bảo hộ tại Việt Nam</p>
+
+  <section class="notice">
+    <h2>Cảnh báo</h2>
+    <p>Nghiêm cấm sao chép, làm giả dưới mọi hình thức. Mọi hành vi vi phạm sẽ bị xử lý theo quy định của pháp luật.</p>
+  </section>
+</main>
+</body>
+</html>
